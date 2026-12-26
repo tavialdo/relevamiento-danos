@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Relevamiento de Daños</title>
+<meta name="description" content="App de campo para reportar y reparar fallas eléctricas por temporal.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.tile.openstreetmap.org https://tile.openstreetmap.org https://server.arcgisonline.com; font-src 'self'; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://*.tile.openstreetmap.org https://server.arcgisonline.com; media-src blob:; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#12181f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Relevamiento">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="iconos/icono-180.png">
+<link rel="icon" href="iconos/icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="vendor/markercluster.css">
+<link rel="stylesheet" href="app.css">
+<script src="js/arranque.js"></script>
+</head>
+<body>
+<header id="barra" hidden>
+  <button id="bAtras" class="ib" aria-label="Volver">‹</button>
+  <div class="tit"><b id="tTit"></b><small id="tSub"></small></div>
+  <button id="bCola" class="cola" hidden></button>
+  <span id="red" class="red"></span>
+</header>
+<main id="v"></main>
+<div id="hoja" class="hoja" hidden><div class="panel" id="panel" role="dialog" aria-modal="true"></div></div>
+<div id="aviso" role="status" aria-live="polite"></div>
+<noscript>Esta app necesita JavaScript.</noscript>
+<script src="vendor/leaflet.js" defer></script>
+<script src="vendor/markercluster.js" defer></script>
+<script src="js/app.js" type="module"></script>
+</body>
+</html>

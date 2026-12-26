@@ -1,0 +1,22 @@
+{
+  "id": "./",
+  "name": "Relevamiento de Daños",
+  "short_name": "Relevamiento",
+  "description": "Reportar, despachar y reparar fallas eléctricas por temporal. Funciona sin señal.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#12181f",
+  "theme_color": "#12181f",
+  "icons": [
+    { "src": "iconos/icono-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "iconos/icono-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "iconos/icono-mask-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Reportar una falla", "short_name": "Reportar", "url": "./#/reportar", "icons": [{ "src": "iconos/icono-192.png", "sizes": "192x192" }] },
+    { "name": "Mis trabajos", "short_name": "Cuadrilla", "url": "./#/cuadrilla", "icons": [{ "src": "iconos/icono-192.png", "sizes": "192x192" }] }
+  ]
+}
